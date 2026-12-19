@@ -32,4 +32,4 @@ async def check(ctx):
     else:
         await ctx.send("Olvidaste subir la imagen :(")
 
-bot.run("MTUyMzM2MzcxMjI1MTk4NjA1MQ.G2aOYv.8-pGETMgPl029bX_PvsLBtnmKecJq90eK_nZUw")
+bot.run("Tu TOKEN")
